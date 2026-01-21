@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://db3x6hhv5s5yi"]
+
+[ext_resource type="PackedScene" uid="uid://cdl3b301qcwf7" path="res://table.glb" id="1_ig7tw"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="table" parent="." instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3999499, -1.1920929e-07, -0.5231793)
